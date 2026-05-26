@@ -25,48 +25,48 @@ const GithubIcon = ({ size = 16 }: { size?: number }) => (
 const MOCK_PROJECTS = [
   {
     id: 'mock-1',
-    title: 'Nova AI Code Helper',
-    description: '一款基于大语言模型与 Next.js 研发的创意 AI 辅助编程助手，支持代码自动补全、审查与重构。',
-    long_description: 'Nova AI Code Helper 是专门为现代前端开发打造的智能化研发工具。项目集成多款流行大模型API，通过上下文精准预测，为开发者在编码过程中提供实时补全、逻辑解释和单元测试生成功能。\n\n技术架构采用 Next.js App Router 配合 React Server Components 进行首屏优化，核心逻辑封装于 Edge Routes 中，确保响应延迟低于 150ms。样式完全采用原生的 CSS Modules 构建，支持柔和的暗黑磨砂玻璃视觉特效。',
-    tags: ['React', 'Next.js', 'TypeScript', 'AI', 'LLMs'],
-    project_url: 'https://example.com',
-    github_url: 'https://github.com'
+    title: '顺店通物流 SaaS 解决方案',
+    description: '顺丰核心物流一站式 SaaS 解决方案，实现多角色、多场景、全链路闭环设计与产品重构。',
+    long_description: '针对顺店通小程序与业务后台进行的深度重构与升级。项目面向大中小型商家提供订单管理、仓储出入库、配送调度与核心数据看板。原系统由于逻辑臃肿、步骤烦琐导致用户流失严重。本次设计主导了从竞品剖析、用户痛点梳理到信息层级精简的全路径体验重构。\n\n成果：最终用户满意度提升至 4.8/5 分，极大挽回了流失与流向客户；并借此成功沉淀出物流 SaaS 产品的标准化应标框架与设计规范体系。',
+    tags: ['移动端', '小程序', '物流SaaS', '产品重构', 'UI/UX设计'],
+    project_url: '#',
+    github_url: '#'
   },
   {
     id: 'mock-2',
-    title: 'Ether Grid Analytics',
-    description: '实时去中心化网络监控大屏，采用三维可视化图表与 WebGL 技术渲染海量账本动态数据。',
-    long_description: 'Ether Grid Analytics 是一个企业级分布式账本监控大屏。专为处理高频次网络事务设计，通过 WebSocket 接入真实网络流，动态刷新网络状态指标。\n\n核心图表层采用 WebGL 加速的 3D 星系网络结构展示节点对等连接。配合 CSS custom variables 与原生动画，使得数据加载与切换流畅自如。',
-    tags: ['WebGL', 'Next.js', 'Supabase', 'ECharts', 'WebGL/3D'],
-    project_url: 'https://example.com',
-    github_url: 'https://github.com'
+    title: '全渠道业务中台系统',
+    description: '重构顺丰全渠道业务中台视觉体系与交互逻辑，统一多端系统集成，显著提升运营效率。',
+    long_description: '作为顺丰大型商家管理物流运营的中枢，本项目聚焦于整合复杂的系统流程并统一多业务线的交互规范。通过重新定义表单交互态、统一全局信息流、整合复杂报表，使得开发团队在面对不同子模块开发时保持极佳的品牌一致性与体验一致性。\n\n成果：实现平台高度集成，帮助商家的整体物流运筹与操作流转效率提升了 10% 到 30%，大大降低了大型商家后台的整体上手与运维成本。',
+    tags: ['B端后台', '物流中台', '交互重构', 'SaaS产品', '效率提升'],
+    project_url: '#',
+    github_url: '#'
   },
   {
     id: 'mock-3',
-    title: 'Aura Creative Portfolio',
-    description: '面向新锐创意工作室的极简响应式摄影与作品集系统，支持全局流光滤镜与视差过渡动画。',
-    long_description: 'Aura Creative Portfolio 是专为视觉艺术家、设计师量身定制的创意作品集平台。着眼于“极简美学”与“沉浸式体验”。\n\n该产品实现了完美的视差滚动效果（Parallax Scrolling）和全局的流光色彩微动画。通过 CSS modules 和原生 CSS Variables，实现了极轻量的样式资源包，整体 Lighthouse 跑分达到 100 满分。',
-    tags: ['CSS Modules', 'Vanilla CSS', 'Figma', 'UX/UI', 'Design'],
-    project_url: 'https://example.com',
-    github_url: 'https://github.com'
+    title: '企业级 B 端 UI 规范解决方案',
+    description: '主导制定顺丰企业级后台设计 standard 规范，提供可复用组件库，显著实现降本增效与应标加速。',
+    long_description: '为应对多系统重复开发、设计风格冲突以及应标演示交付慢等核心痛点，主导制定并实施了华东区统一的后台规范设计体系。设计并沉淀了包含 100+ 交互组件及图表样式的组件库与资产包。\n\n成果：该方案使 UI 设计与前端开发的平均协作工时累计节约了 251 小时，极大加快了政企大客户投标文件的方案可视化呈现速度，并显著降低了维护和开发成本。',
+    tags: ['设计系统', '组件库', '标准化', '组件化', '降本增效', 'UI规范'],
+    project_url: '#',
+    github_url: '#'
   },
   {
     id: 'mock-4',
-    title: 'Pulse Flow Management',
-    description: '轻量化团队项目协作与敏捷看板系统，搭载 Supabase 实时数据库服务实现多端协同。',
-    long_description: 'Pulse Flow 是一款极简的看板式协同工具，旨在简化团队任务管理流程。\n\n项目完全基于 Supabase 的 Realtime subscription（实时订阅机制）开发，当一位协作者拖拽卡片时，其他所有在线成员的屏幕将同步生成无缝过渡动画。数据库访问通过 Row Level Security 控制，提供企业级数据安全性。',
-    tags: ['React', 'Supabase', 'Realtime', 'SaaS'],
-    project_url: 'https://example.com',
-    github_url: 'https://github.com'
+    title: '智慧快递助手 IoT 解决方案',
+    description: '结合 IoT 智能硬件与物流营运一体化的大屏数据可视化与管理终端，支撑全国 43 个业务区。',
+    long_description: '这是一套由智能营运硬件、设备状态大屏监控与运营后台管理组成的软硬件一体化解决方案。为了解决传统营运中人力成本高、状态数据不透明的硬伤，项目重构了智能收发设备和智能楼宇机器人派送交互模块，并设计了全国性及业务区两级数据监控大屏。\n\n成果：目前项目已成功推广覆盖超 400 个客户，首批设备上线 400 台以上。在 2020 年上半年，通过该解决方案成功处理的快件业务量突破 1 亿单。',
+    tags: ['数据大屏', 'IoT物联网', '智慧物流', '硬件管理', '可视化'],
+    project_url: '#',
+    github_url: '#'
   }
 ];
 
 const CATEGORIES = [
   { id: 'all', name: '全部' },
-  { id: 'next', name: 'React/Next.js' },
-  { id: 'ai', name: 'AI/智能' },
-  { id: '3d', name: '三维渲染/WebGL' },
-  { id: 'design', name: '设计与创意' }
+  { id: 'mobile', name: '移动端/小程序' },
+  { id: 'middle', name: '中台与后台系统' },
+  { id: 'visual', name: '数据可视化大屏' },
+  { id: 'standards', name: '设计规范组件化' }
 ];
 
 export default function Projects() {
@@ -113,17 +113,17 @@ export default function Projects() {
     if (activeFilter !== 'all') {
       result = result.filter((project) => {
         const tags = project.tags?.map((t: string) => t.toLowerCase()) || [];
-        if (activeFilter === 'next') {
-          return tags.includes('next.js') || tags.includes('react') || tags.includes('typescript');
+        if (activeFilter === 'mobile') {
+          return tags.includes('移动端') || tags.includes('小程序') || tags.includes('b端小程序');
         }
-        if (activeFilter === 'ai') {
-          return tags.includes('ai') || tags.includes('llms');
+        if (activeFilter === 'middle') {
+          return tags.includes('中台系统') || tags.includes('b端后台') || tags.includes('物流中台') || tags.includes('中台与后台') || tags.includes('saas产品') || tags.includes('中台与后台系统') || tags.includes('中台') || tags.includes('b端中后台');
         }
-        if (activeFilter === '3d') {
-          return tags.includes('webgl') || tags.includes('webgl/3d') || tags.includes('echarts');
+        if (activeFilter === 'visual') {
+          return tags.includes('数据大屏') || tags.includes('iot物联网') || tags.includes('智慧物流') || tags.includes('可视化') || tags.includes('数据大屏');
         }
-        if (activeFilter === 'design') {
-          return tags.includes('design') || tags.includes('css modules') || tags.includes('vanilla css') || tags.includes('figma') || tags.includes('ux/ui');
+        if (activeFilter === 'standards') {
+          return tags.includes('设计系统') || tags.includes('组件库') || tags.includes('标准化') || tags.includes('组件化') || tags.includes('ui规范');
         }
         return false;
       });
@@ -148,7 +148,7 @@ export default function Projects() {
       <div className={styles.header}>
         <h1 className={`${styles.title} text-gradient`}>作品展示</h1>
         <p className={styles.subtitle}>
-          这里记录了我自主研发以及深度参与设计的产品与工程项目，涵盖 AI 辅助开发、三维图形渲染以及实时多端同步应用。
+          这里记录了我作为解决方案负责人与 UED 设计师主导和深度参与的顺丰物流产品、中后台系统及智能硬件大屏等核心解决方案。
         </p>
       </div>
 

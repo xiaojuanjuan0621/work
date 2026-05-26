@@ -10,35 +10,35 @@ import styles from './articles.module.css';
 const MOCK_ARTICLES = [
   {
     id: 'mock-a1',
-    title: '使用 Next.js App Router 打造极致性能网站的最佳实践',
-    summary: '深入探讨 React Server Components 的生命周期、数据获取缓存机制以及搭配 CSS Modules 时的样式首屏渲染优化技巧。',
+    title: '企业级 B 端系统设计规范与组件化降本增效实践',
+    summary: '详述如何通过统一的 UI 规范与组件库沉淀，减少重复开发工时，提升大客户投标应标速度与品牌一致性。',
     created_at: '2026-05-20T08:00:00.000Z',
     read_time: 6,
-    tags: ['Next.js', 'React', 'Performance']
+    tags: ['设计规范', 'B端标准化', '组件化']
   },
   {
     id: 'mock-a2',
-    title: '深入浅出 Supabase：独立开发者的全栈数据库武器',
-    summary: '从 PostgreSQL 底层机制切入，详解如何利用 Supabase Auth 进行第三方登录，以及通过行级安全策略（RLS）构建稳固的 API 防线。',
+    title: '5W2H 框架在物流 SaaS 解决方案从 0 到 1 规划中的应用',
+    summary: '以顺店通重构和丰友惠平台开发为例，拆解如何通过 5W2H 展开需求调研、方案设计、成本测算与闭环交付。',
     created_at: '2026-05-15T08:00:00.000Z',
     read_time: 8,
-    tags: ['Supabase', 'Postgres', 'Security']
+    tags: ['解决方案', '5W2H方法论', '产品设计']
   },
   {
     id: 'mock-a3',
-    title: 'CSS Modules 还是 Tailwind CSS？我的样式方案选型思考',
-    summary: '对当今前端最为主流的两大 CSS 编写范式进行全方位比对，分析它们在代码复用性、打包体积、首屏性能及动态主题定制上的优劣。',
+    title: '竞标大客户应标方案编制与差异化竞品提炼的核心秘诀',
+    summary: '梳理政企与大客户应标的技术与设计方案，详述如何在方案中精准提炼出契合客户诉求的差异化竞争优势以提高中标率。',
     created_at: '2026-05-02T12:00:00.000Z',
     read_time: 5,
-    tags: ['CSS', 'Vanilla CSS', 'Tailwind']
+    tags: ['售前应标', '解决方案', '竞品分析']
   }
 ];
 
 const CATEGORIES = [
   { id: 'all', name: '全部' },
-  { id: 'next', name: 'Next.js / React' },
-  { id: 'supabase', name: 'Supabase' },
-  { id: 'css', name: 'CSS 样式' }
+  { id: 'sol', name: '解决方案' },
+  { id: 'design', name: '设计规范' },
+  { id: 'bidding', name: '售前与应标' }
 ];
 
 export default function Articles() {
@@ -83,14 +83,14 @@ export default function Articles() {
     if (activeFilter !== 'all') {
       result = result.filter((article) => {
         const tags = article.tags?.map((t: string) => t.toLowerCase()) || [];
-        if (activeFilter === 'next') {
-          return tags.includes('next.js') || tags.includes('react') || tags.includes('performance');
+        if (activeFilter === 'sol') {
+          return tags.includes('解决方案') || tags.includes('5w2h方法论') || tags.includes('产品设计');
         }
-        if (activeFilter === 'supabase') {
-          return tags.includes('supabase') || tags.includes('postgres') || tags.includes('security');
+        if (activeFilter === 'design') {
+          return tags.includes('设计规范') || tags.includes('b端标准化') || tags.includes('组件化');
         }
-        if (activeFilter === 'css') {
-          return tags.includes('css') || tags.includes('vanilla css') || tags.includes('tailwind');
+        if (activeFilter === 'bidding') {
+          return tags.includes('售前与应标') || tags.includes('售前应标') || tags.includes('竞品分析');
         }
         return false;
       });
@@ -123,7 +123,7 @@ export default function Articles() {
       <div className={styles.header}>
         <h1 className={`${styles.title} text-gradient`}>个人博客</h1>
         <p className={styles.subtitle}>
-          分享全栈开发、系统架构、用户体验设计以及独立产品开发的心路历程与技术实践。
+          分享在物流 SaaS、大客户解决方案、设计规范体系沉淀以及售前应标讲标等领域的工程实践与思考。
         </p>
       </div>
 

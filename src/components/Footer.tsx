@@ -95,7 +95,7 @@ export default function Footer() {
             <TwitterIcon size={18} />
           </a>
           <a
-            href="mailto:contact@example.com"
+            href="mailto:49769234@qq.com"
             className={styles.socialIcon}
             aria-label="Email"
           >

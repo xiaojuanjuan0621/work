@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Mail, MapPin, Clock, Send, CheckCircle, AlertCircle, Loader2 } from 'lucide-react';
+import { Mail, MapPin, Clock, Send, CheckCircle, AlertCircle, Loader2, Phone, MessageCircle } from 'lucide-react';
 import { supabase } from '@/lib/supabaseClient';
 import styles from './contact.module.css';
 
@@ -95,8 +95,30 @@ export default function Contact() {
               <div>
                 <div className={styles.infoLabel}>电子邮箱</div>
                 <div className={styles.infoValue}>
-                  <a href="mailto:contact@example.com">contact@example.com</a>
+                  <a href="mailto:49769234@qq.com">49769234@qq.com</a>
                 </div>
+              </div>
+            </div>
+
+            <div className={styles.infoItem}>
+              <div className={styles.infoIcon}>
+                <Phone size={20} />
+              </div>
+              <div>
+                <div className={styles.infoLabel}>联系电话</div>
+                <div className={styles.infoValue}>
+                  <a href="tel:13761103826">13761103826</a>
+                </div>
+              </div>
+            </div>
+
+            <div className={styles.infoItem}>
+              <div className={styles.infoIcon}>
+                <MessageCircle size={20} />
+              </div>
+              <div>
+                <div className={styles.infoLabel}>微信联络</div>
+                <div className={styles.infoValue}>wang13761103826</div>
               </div>
             </div>
 
@@ -106,17 +128,7 @@ export default function Contact() {
               </div>
               <div>
                 <div className={styles.infoLabel}>工作地点</div>
-                <div className={styles.infoValue}>中国 · 深圳</div>
-              </div>
-            </div>
-
-            <div className={styles.infoItem}>
-              <div className={styles.infoIcon}>
-                <Clock size={20} />
-              </div>
-              <div>
-                <div className={styles.infoLabel}>响应时间</div>
-                <div className={styles.infoValue}>24 小时内快速回复</div>
+                <div className={styles.infoValue}>中国 · 上海</div>
               </div>
             </div>
           </div>

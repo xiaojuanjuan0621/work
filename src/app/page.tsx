@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { ArrowRight, Code, Database, Sparkles, Terminal, Cpu, Layout, Layers } from 'lucide-react';
+import { ArrowRight, Code, Database, Sparkles, Terminal, Cpu, Layout, Layers, Presentation, FileText } from 'lucide-react';
 import { supabase } from '@/lib/supabaseClient';
 import styles from './page.module.css';
 
@@ -10,25 +10,25 @@ import styles from './page.module.css';
 const MOCK_PROJECTS = [
   {
     id: 'mock-1',
-    title: 'Nova AI Code Helper',
-    description: '一款基于大语言模型与 Next.js 研发的创意 AI 辅助编程助手，支持代码自动补全、审查与重构。',
-    tags: ['React', 'TypeScript', 'Next.js', 'LLMs'],
+    title: '顺店通物流 SaaS 解决方案',
+    description: '顺丰核心物流一站式 SaaS 解决方案，面向商家提供订单、仓储、调度、客户管理一体化服务，助力商家重构物流价值。',
+    tags: ['B端小程序', '物流SaaS', '产品重构', 'UI/UX交互'],
     project_url: '#',
     github_url: '#'
   },
   {
     id: 'mock-2',
-    title: 'Ether Grid Analytics',
-    description: '实时去中心化网络监控大屏，采用三维可视化图表与 WebGL 技术渲染海量账本动态数据。',
-    tags: ['WebGL', 'Next.js', 'Supabase', 'ECharts'],
+    title: '全渠道业务中台解决方案',
+    description: '重构顺丰全渠道业务中台视觉体系与交互体验，打通多系统壁垒，大幅提升平台运转与集成效率。',
+    tags: ['业务中台', 'B端后台', '体验重构', 'SaaS产品'],
     project_url: '#',
     github_url: '#'
   },
   {
     id: 'mock-3',
-    title: 'Aura Creative Portfolio',
-    description: '面向新锐创意工作室的极简响应式摄影与作品集系统，支持全局流光滤镜与视差过渡动画。',
-    tags: ['CSS Modules', 'Vanilla CSS', 'RSC', 'Figma'],
+    title: '智慧快递助手 IoT 解决方案',
+    description: '智能硬件与物流营运一体化解决方案，涵盖数据大屏、后台管理及设备可视化，助力政企园区投标。',
+    tags: ['数据大屏', 'IoT物联网', '智慧物流', '可视化设计'],
     project_url: '#',
     github_url: '#'
   }
@@ -37,29 +37,29 @@ const MOCK_PROJECTS = [
 const MOCK_ARTICLES = [
   {
     id: 'mock-a1',
-    title: '使用 Next.js App Router 打造极致性能网站的最佳实践',
-    summary: '深入探讨 React Server Components 的生命周期、数据获取缓存机制以及搭配 CSS Modules 时的样式首屏渲染优化技巧。',
+    title: '企业级 B 端系统设计规范与组件化降本增效实践',
+    summary: '详述如何通过统一的 UI 规范与组件库沉淀，减少重复开发工时，提升大客户投标应标速度与品牌一致性。',
     created_at: '2026-05-20T08:00:00.000Z',
     read_time: 6,
-    tags: ['Next.js', 'Performance']
+    tags: ['设计规范', 'B端标准化']
   },
   {
     id: 'mock-a2',
-    title: '深入浅出 Supabase：独立开发者的全栈数据库武器',
-    summary: '从 PostgreSQL 底层机制切入，详解如何利用 Supabase Auth 进行第三方登录，以及通过行级安全策略（RLS）构建稳固的 API 防线。',
+    title: '5W2H 框架在物流 SaaS 解决方案从 0 到 1 规划中的应用',
+    summary: '以顺店通重构和丰友惠平台开发为例，拆解如何通过 5W2H 展开需求调研、方案设计、成本测算与闭环交付。',
     created_at: '2026-05-15T08:00:00.000Z',
     read_time: 8,
-    tags: ['Supabase', 'Postgres']
+    tags: ['解决方案', '5W2H方法论']
   }
 ];
 
 const TECH_STACK = [
-  { name: 'React / Next.js', icon: <Code size={24} /> },
-  { name: 'TypeScript', icon: <Terminal size={24} /> },
-  { name: 'Node.js', icon: <Cpu size={24} /> },
-  { name: 'Supabase / PostgreSQL', icon: <Database size={24} /> },
-  { name: 'CSS Modules', icon: <Layout size={24} /> },
-  { name: 'UI / UX Design', icon: <Layers size={24} /> }
+  { name: '售前解决方案策划 / 应标支撑', icon: <Presentation size={24} /> },
+  { name: '高级 UI / UX 交互设计', icon: <Layers size={24} /> },
+  { name: 'B 端中后台 & SaaS 产品设计', icon: <Database size={24} /> },
+  { name: 'Axure 动态原型 & 演示 Demo', icon: <Terminal size={24} /> },
+  { name: '智慧物流 IoT & 数据大屏', icon: <Cpu size={24} /> },
+  { name: 'AIGC 辅助方案 & 宣传物料', icon: <Sparkles size={24} /> }
 ];
 
 export default function Home() {
@@ -123,7 +123,7 @@ export default function Home() {
         <div className={styles.badge}>
           <span className={styles.badgeDot}></span>
           <Sparkles size={14} style={{ color: 'var(--accent-purple)' }} />
-          <span>开放接收新项目与全职机会</span>
+          <span>9 年售前解决方案与高级 UED 实践经验</span>
         </div>
         
         <h1 className={`${styles.title} text-gradient`}>
@@ -131,7 +131,7 @@ export default function Home() {
         </h1>
         
         <p className={styles.subtitle}>
-          你好，我是 Wangjuan。一名全栈软件开发工程师与创意设计师。我擅长利用 React、Next.js 与 PostgreSQL 打造高效、安全且视觉卓越的互联网应用程序。
+          你好，我是王娟。一名拥有 9 年丰富经验的售前解决方案专家与高级 UED 设计师。我长期服务于顺丰科技、金融与航空等大客户及政企项目，擅长 B 端 SaaS 解决方案设计、复杂产品重构、数据可视化大屏及标准化组件库建设，致力于通过商业洞察与体验设计为客户创造可量化的价值。
         </p>
         
         <div className={styles.ctas}>
