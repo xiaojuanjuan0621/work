@@ -131,7 +131,7 @@ export default function Home() {
         </h1>
         
         <p className={styles.subtitle}>
-          你好，我是 Weifeng。一名全栈软件开发工程师与创意设计师。我擅长利用 React、Next.js 与 PostgreSQL 打造高效、安全且视觉卓越的互联网应用程序。
+          你好，我是 Wangjuan。一名全栈软件开发工程师与创意设计师。我擅长利用 React、Next.js 与 PostgreSQL 打造高效、安全且视觉卓越的互联网应用程序。
         </p>
         
         <div className={styles.ctas}>

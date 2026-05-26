@@ -59,7 +59,7 @@ export default function Footer() {
       <div className={styles.container}>
         <div className={styles.brand}>
           <Link href="/" className={styles.logo}>
-            Weifeng.
+            Wangjuan.
           </Link>
           <p className={styles.description}>
             探索前沿科技，打造极致体验。专注于全栈开发与创意设计，将无限想象转化为现实代码。
@@ -104,7 +104,7 @@ export default function Footer() {
         </div>
 
         <div className={styles.copyright}>
-          <div>&copy; {currentYear} Weifeng. 保留所有权利.</div>
+          <div>&copy; {currentYear} Wangjuan. 保留所有权利.</div>
           <div style={{ color: 'var(--text-muted)' }}>
             由 Next.js 与 Supabase 驱动
           </div>

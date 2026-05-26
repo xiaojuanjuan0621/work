@@ -47,7 +47,7 @@ export default function Header() {
       <header className={styles.header}>
         {/* Logo */}
         <Link href="/" className={styles.logo}>
-          Weifeng<span className={styles.logoDot}></span>
+          Wangjuan<span className={styles.logoDot}></span>
         </Link>
 
         {/* Desktop Nav */}
