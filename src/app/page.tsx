@@ -127,7 +127,7 @@ export default function Home() {
         </div>
         
         <h1 className={`${styles.title} text-gradient`}>
-          构建极致性能与精美设计的全栈数字体验
+          让我们用热烈的掌声欢迎21世纪最伟大的创造者王娟
         </h1>
         
         <p className={styles.subtitle}>
